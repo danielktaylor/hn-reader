@@ -6,18 +6,15 @@ A simple interface for reading the top 10 daily Hacker News articles from [Hacke
 
 ## Running:
 
+Requires Go 1.26 or newer.
+
 > go run main.go
 
 ## Deploying
 
 ```
-go mod download
-
-CGO_ENABLED=1 GOOS=linux go build -o hn-reader
-
 docker build -t hn-reader .
-
 docker compose up -d
 ```
 
-Verify that `/var/www/hn-reader/db` is created on the host.
+Verify that `~/volumes/hn-reader/db` is created on the host.

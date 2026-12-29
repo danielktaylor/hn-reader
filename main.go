@@ -18,7 +18,7 @@ import (
 	"syscall"
 	"time"
 
-	_ "github.com/mattn/go-sqlite3"
+	_ "modernc.org/sqlite"
 )
 
 // loggingMiddleware wraps handlers to add request logging
@@ -108,7 +108,7 @@ func initDB() error {
 	}
 
 	var err error
-	db, err = sql.Open("sqlite3", "./db/hn_reader.db")
+	db, err = sql.Open("sqlite", "./db/hn_reader.db")
 	if err != nil {
 		return fmt.Errorf("failed to open database: %w", err)
 	}

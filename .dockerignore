@@ -1,15 +1,14 @@
-# Source files
-*.go
-go.mod
-go.sum
+# Local build output (the image builds its own binary)
+hn-reader
 
 # Database (will be created at runtime)
 *.db
 db/
 
-# Git
+# Git and macOS
 .git
 .gitignore
+.DS_Store
 
 # IDE
 .vscode
